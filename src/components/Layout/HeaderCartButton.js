@@ -16,7 +16,7 @@ const HeaderCartButton = (props) => {
     btnIsHighLighted ? classes.bump : ""
   }`;
   useEffect(() => {
-    if (cartCtx.items.length === 0) {
+    if (items.length === 0) {
       return;
     }
     setBtnIsHighLighted(true);
